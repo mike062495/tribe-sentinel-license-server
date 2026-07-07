@@ -1,0 +1,7 @@
+Invoke-RestMethod `
+-Method Post `
+-Uri "http://localhost:3000/create-license" `
+-Headers @{ Authorization = "Bearer 62282TUNCHI13" }
+
+
+
